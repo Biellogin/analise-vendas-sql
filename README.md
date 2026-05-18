@@ -27,6 +27,6 @@ A análise permitiu identificar as categorias mais lucrativas da loja de forma c
 * **Informática:** Lidera o faturamento com foco em produtos de maior valor agregado (Notebooks e Monitores).
 * **Celulares:** Segunda categoria mais forte em receita.
 * **Acessórios:** Menor faturamento, ideal para estratégias de vendas combinadas (cross-selling).
-
+<img width="1366" height="605" alt="sql - test" src="https://github.com/user-attachments/assets/8530bc76-6e64-431d-a566-cc6403209525" />
 ---
 *Projeto desenvolvido para fins de estudo e portfólio.*
